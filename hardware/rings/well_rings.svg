@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="159.0mm" height="102.0mm" viewBox="0 0 159.0 102.0">
+<!-- Hubris rev B well rings: 40 rings, 11.1 mm hole, 16 mm square, for 1/16 in silicone sheet. Cut holes first (inner group), then squares. -->
+<g id="holes" fill="none" stroke="#0000ff" stroke-width="0.1">
+<circle cx="13.00" cy="13.00" r="5.550"/>
+<circle cx="32.00" cy="13.00" r="5.550"/>
+<circle cx="51.00" cy="13.00" r="5.550"/>
+<circle cx="70.00" cy="13.00" r="5.550"/>
+<circle cx="89.00" cy="13.00" r="5.550"/>
+<circle cx="108.00" cy="13.00" r="5.550"/>
+<circle cx="127.00" cy="13.00" r="5.550"/>
+<circle cx="146.00" cy="13.00" r="5.550"/>
+<circle cx="13.00" cy="32.00" r="5.550"/>
+<circle cx="32.00" cy="32.00" r="5.550"/>
+<circle cx="51.00" cy="32.00" r="5.550"/>
+<circle cx="70.00" cy="32.00" r="5.550"/>
+<circle cx="89.00" cy="32.00" r="5.550"/>
+<circle cx="108.00" cy="32.00" r="5.550"/>
+<circle cx="127.00" cy="32.00" r="5.550"/>
+<circle cx="146.00" cy="32.00" r="5.550"/>
+<circle cx="13.00" cy="51.00" r="5.550"/>
+<circle cx="32.00" cy="51.00" r="5.550"/>
+<circle cx="51.00" cy="51.00" r="5.550"/>
+<circle cx="70.00" cy="51.00" r="5.550"/>
+<circle cx="89.00" cy="51.00" r="5.550"/>
+<circle cx="108.00" cy="51.00" r="5.550"/>
+<circle cx="127.00" cy="51.00" r="5.550"/>
+<circle cx="146.00" cy="51.00" r="5.550"/>
+<circle cx="13.00" cy="70.00" r="5.550"/>
+<circle cx="32.00" cy="70.00" r="5.550"/>
+<circle cx="51.00" cy="70.00" r="5.550"/>
+<circle cx="70.00" cy="70.00" r="5.550"/>
+<circle cx="89.00" cy="70.00" r="5.550"/>
+<circle cx="108.00" cy="70.00" r="5.550"/>
+<circle cx="127.00" cy="70.00" r="5.550"/>
+<circle cx="146.00" cy="70.00" r="5.550"/>
+<circle cx="13.00" cy="89.00" r="5.550"/>
+<circle cx="32.00" cy="89.00" r="5.550"/>
+<circle cx="51.00" cy="89.00" r="5.550"/>
+<circle cx="70.00" cy="89.00" r="5.550"/>
+<circle cx="89.00" cy="89.00" r="5.550"/>
+<circle cx="108.00" cy="89.00" r="5.550"/>
+<circle cx="127.00" cy="89.00" r="5.550"/>
+<circle cx="146.00" cy="89.00" r="5.550"/>
+</g><g id="squares" fill="none" stroke="#ff0000" stroke-width="0.1">
+<rect x="5.00" y="5.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="24.00" y="5.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="43.00" y="5.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="62.00" y="5.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="81.00" y="5.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="100.00" y="5.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="119.00" y="5.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="138.00" y="5.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="5.00" y="24.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="24.00" y="24.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="43.00" y="24.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="62.00" y="24.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="81.00" y="24.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="100.00" y="24.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="119.00" y="24.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="138.00" y="24.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="5.00" y="43.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="24.00" y="43.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="43.00" y="43.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="62.00" y="43.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="81.00" y="43.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="100.00" y="43.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="119.00" y="43.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="138.00" y="43.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="5.00" y="62.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="24.00" y="62.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="43.00" y="62.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="62.00" y="62.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="81.00" y="62.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="100.00" y="62.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="119.00" y="62.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="138.00" y="62.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="5.00" y="81.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="24.00" y="81.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="43.00" y="81.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="62.00" y="81.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="81.00" y="81.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="100.00" y="81.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="119.00" y="81.00" width="16.0" height="16.0" rx="1.5"/>
+<rect x="138.00" y="81.00" width="16.0" height="16.0" rx="1.5"/>
+</g></svg>
